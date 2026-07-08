@@ -14,8 +14,16 @@ deliberately low-volume (a handful of runs, ~sub-cent to a few cents each).
 
 - `.github/workflows/` — experiment workflows: `.md` source plus the compiled
   `.lock.yml` committed alongside it.
-- `experiments/` — per-experiment logs: config, run id, measured AIC, and the
-  finding. The commit history is the experiment log.
+- `experiments/` — the experimentation framework and per-experiment logs. Start
+  at [`experiments/README.md`](experiments/README.md): the run loop, how to
+  measure AIC, the standing config, and the experiment backlog. The commit
+  history is the experiment log.
+
+## Status
+
+Paused — personal Copilot balance exhausted 2026-07-08; runs here bill personal
+quota. Resumes at the credit reset (~end of August 2026). See
+[`experiments/README.md`](experiments/README.md) for details.
 
 ## Compiling
 

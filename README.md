@@ -16,7 +16,7 @@ deliberately low-volume (a handful of runs, ~sub-cent to a few cents each).
   `.lock.yml` committed alongside it.
 - `experiments/` — the experimentation framework and per-experiment logs. Start
   at [`experiments/README.md`](experiments/README.md): the run loop, how to
-  measure AIC, the standing config, and the experiment backlog. The commit
+  measure AIC and the standing config. The commit
   history is the experiment log.
 
 ## Status
